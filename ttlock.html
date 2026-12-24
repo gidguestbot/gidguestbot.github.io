@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Чат-бот для умных замков TTLock — автозаселение под ключ | Гид гостя</title>
+  <meta name="description" content="Интеграция умных замков TTLock с чат-ботом в MAX и Telegram: автоматическая генерация временных 4-значных кодов на даты брони, один код на общий вход и студию, автоприветствие по открытию двери. От 10 000 ₽.">
+  <meta name="keywords" content="TTLock чат-бот, интеграция TTLock Telegram MAX, автозаселение умный замок, временные коды TTLock, автоматизация посуточной аренды, гид гостя">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://gidguestbot.github.io/ttlock.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="Гид гостя">
+  <meta property="og:title" content="Чат-бот для умных замков TTLock — полный автомат заселения">
+  <meta property="og:description" content="Автоматическая выдача временных кодов TTLock после договора и оплаты, один код на несколько дверей и автоприветствие в момент открытия замка.">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f8fafc; color: #0f172a; }
+    .hero-bg { background: radial-gradient(circle at 15% 20%, rgba(37,99,235,0.14), transparent 45%), radial-gradient(circle at 85% 15%, rgba(99,102,241,0.12), transparent 40%), linear-gradient(180deg, #ffffff 0%, #f8fafc 100%); }
+  </style>
+</head>
+<body class="antialiased overflow-x-hidden">
+
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-2.5 shrink-0">
+        <span class="w-9 h-9 rounded-xl bg-blue-600 text-white flex items-center justify-center font-bold text-lg">Г</span>
+        <span class="font-bold text-slate-900">Гид гостя</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-5 text-sm font-medium text-slate-600">
+        <a href="index.html" class="hover:text-blue-600">Главная</a>
+        <a href="keybox.html" class="hover:text-blue-600">Кейбокс</a>
+        <a href="ttlock.html" class="text-blue-700 font-semibold">TTLock</a>
+        <a href="business.html" class="hover:text-blue-600">Для УК (10–30+)</a>
+      </nav>
+      <a href="https://t.me/demo_gid_gostya_bot" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold whitespace-nowrap">Демо-бот</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-bg py-14 sm:py-20 border-b border-slate-200/80">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6">
+        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-blue-50 border border-blue-200 text-blue-700 text-xs sm:text-sm font-semibold mb-5">
+          Полная автоматизация с умными замками TTLock
+        </div>
+        <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-slate-900 leading-tight max-w-4xl">
+          Умные замки TTLock + чат-бот «Гид гостя» в MAX и Telegram
+        </h1>
+        <p class="mt-5 text-base sm:text-lg text-slate-600 leading-relaxed max-w-3xl">
+          Никакой ручной генерации паролей в приложении. Бот сам создаёт временный 4-значный код ровно на часы проживания гостя, отправляет его после договора и оплаты, а в момент открытия двери включает приветственное меню.
+        </p>
+        <div class="mt-8 flex flex-col sm:flex-row sm:flex-wrap gap-3">
+          <a href="https://t.me/demo_gid_gostya_bot" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-semibold">Демо в Telegram</a>
+          <a href="https://max.ru/id771001284350_3_bot" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-white hover:bg-slate-50 text-slate-900 font-semibold border border-slate-300">Демо в MAX</a>
+          <a href="index.html#pricing" class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-semibold">Смотреть тарифы</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-16 max-w-5xl mx-auto px-4 sm:px-6">
+      <h2 class="text-2xl sm:text-3xl font-bold text-slate-900">Что умеет связка с TTLock</h2>
+      <div class="mt-8 grid md:grid-cols-2 gap-5">
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+          <h3 class="font-bold text-slate-900 text-lg">Временный код по расписанию каждой квартиры</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">Код создаётся автоматически ровно под часы заезда и выезда конкретного объекта (например, 14:00–12:00 для одних квартир и 15:00–13:00 для других) и перестаёт работать после окончания брони.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+          <h3 class="font-bold text-slate-900 text-lg">Один код на несколько дверей</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">Идеально для разделённых квартир (евродвушек на 2 студии): гость получает один общий 4-значный код с <code>#</code>, который открывает и общую входную дверь, и дверь его студии.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+          <h3 class="font-bold text-slate-900 text-lg">Автоприветствие по открытию замка</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">Бот отслеживает журнал открытий входной двери через Wi-Fi-шлюз TTLock. Как только дверь открыта именно кодом этого гостя, бот сам отправляет приветствие, Wi-Fi, парковку, технику, мусор и гид по району.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+          <h3 class="font-bold text-slate-900 text-lg">Подстраховка, если шлюз моргнул</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">До открытия двери гость видит только код, видеоинструкции и запасную кнопку «Я уже в квартире». Если Wi-Fi на минуту пропадёт, гость всё равно откроет меню сам — без звонка вам.</p>
+        </div>
+      </div>
+
+      <div class="mt-10 rounded-2xl bg-slate-900 text-white p-6 sm:p-8 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+        <div>
+          <h2 class="text-xl font-bold">Стоимость внедрения с TTLock</h2>
+          <p class="mt-2 text-sm text-slate-300">От <strong class="text-white">10 000 ₽</strong> за 1 квартиру, <strong class="text-white">25 000 ₽</strong> за 2–4, <strong class="text-white">35 000 ₽</strong> за 5–7 квартир. Поддержание — <strong class="text-emerald-400">5 000 ₽/год</strong> (≈ 417 ₽/мес) на любом тарифе без лимита кодов и договоров.</p>
+        </div>
+        <a href="https://t.me/iGostiufa" target="_blank" rel="noopener noreferrer" class="shrink-0 inline-flex items-center justify-center px-6 py-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-semibold text-sm">Подключить TTLock</a>
+      </div>
+    </section>
+
+    <section class="py-12 bg-white border-t border-slate-200">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 text-center">
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900">Свяжитесь, чтобы проверить совместимость ваших замков</h2>
+        <div class="mt-6 flex flex-col sm:flex-row sm:flex-wrap justify-center gap-3 text-sm font-semibold">
+          <a href="https://t.me/iGostiufa" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-xl bg-blue-600 hover:bg-blue-700 text-white">Telegram (@iGostiufa)</a>
+          <a href="https://max.ru/u/f9LHodD0cOIawfYF82hCCMcM7IFwvpigwoYOXH3HQNpWbXVIh-emB5zmgMo" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white">Написать в MAX</a>
+          <a href="tel:+79273379436" class="px-5 py-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-900">+7 927 337-94-36</a>
+          <a href="mailto:gidguestchatbot@gmail.com" class="px-5 py-3 rounded-xl border border-slate-200 hover:bg-slate-50 text-slate-800">gidguestchatbot@gmail.com</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-200 bg-slate-50 py-6 text-center text-xs text-slate-500">
+    <div class="max-w-6xl mx-auto px-4 flex flex-wrap justify-center gap-x-5 gap-y-2">
+      <span>© 2026 Гид гостя</span>
+      <a href="index.html" class="hover:text-blue-600">Главная</a>
+      <a href="keybox.html" class="hover:text-blue-600">Заселение с кейбоксом</a>
+      <a href="business.html" class="hover:text-blue-600">Для управляющих (10–30+)</a>
+    </div>
+  </footer>
+</body>
+</html>

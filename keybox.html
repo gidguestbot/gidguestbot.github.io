@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Чат-бот для заселения через кейбокс (мини-сейф) — Гид гостя</title>
+  <meta name="description" content="Бесконтактное заселение в посуточные квартиры через обычный кейбокс (мини-сейф) без умного замка и платных API. Бот в MAX и Telegram: договор PDF и ПЭП, фото паспорта, оплата СБП, выдача кода и сигнал горничной. От 10 000 ₽.">
+  <meta name="keywords" content="кейбокс посуточная аренда, мини-сейф для ключей бот, заселение через кейбокс, бесконтактное заселение без умного замка, чат-бот MAX Telegram, гид гостя">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://gidguestbot.github.io/keybox.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="Гид гостя">
+  <meta property="og:title" content="Чат-бот для заселения через кейбокс (мини-сейф)">
+  <meta property="og:description" content="Запустите бесконтактное заселение без покупки TTLock: договор ПЭП, оплата СБП, выдача кода мини-сейфа, гид по квартире и напоминание сменить код после выезда.">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f8fafc; color: #0f172a; }
+    .hero-bg { background: radial-gradient(circle at 12% 20%, rgba(16,185,129,0.12), transparent 45%), radial-gradient(circle at 88% 10%, rgba(37,99,235,0.10), transparent 40%), linear-gradient(180deg, #ffffff 0%, #f8fafc 100%); }
+  </style>
+</head>
+<body class="antialiased overflow-x-hidden">
+
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-2.5 shrink-0">
+        <span class="w-9 h-9 rounded-xl bg-blue-600 text-white flex items-center justify-center font-bold text-lg">Г</span>
+        <span class="font-bold text-slate-900">Гид гостя</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-5 text-sm font-medium text-slate-600">
+        <a href="index.html" class="hover:text-blue-600">Главная</a>
+        <a href="keybox.html" class="text-emerald-700 font-semibold">Кейбокс</a>
+        <a href="ttlock.html" class="hover:text-blue-600">TTLock</a>
+        <a href="business.html" class="hover:text-blue-600">Для УК (10–30+)</a>
+      </nav>
+      <a href="https://t.me/demo_gid_gostya_bot" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold whitespace-nowrap">Демо-бот</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-bg py-14 sm:py-20 border-b border-slate-200/80">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6">
+        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs sm:text-sm font-semibold mb-5">
+          Без покупки умных замков и платных API
+        </div>
+        <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-slate-900 leading-tight max-w-4xl">
+          Автозаселение через обычный кейбокс (мини-сейф) в MAX и Telegram
+        </h1>
+        <p class="mt-5 text-base sm:text-lg text-slate-600 leading-relaxed max-w-3xl">
+          Если на квартире уже стоит механический мини-сейф для ключей — менять дверь не нужно. Бот <strong class="text-slate-900">«Гид гостя»</strong> берёт на себя договор, паспорт и оплату, а код от кейбокса выдаёт строго после вашего подтверждения.
+        </p>
+        <div class="mt-8 flex flex-col sm:flex-row sm:flex-wrap gap-3">
+          <a href="https://t.me/demo_gid_gostya_bot" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold">Демо в Telegram</a>
+          <a href="https://max.ru/id771001284350_3_bot" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-white hover:bg-slate-50 text-slate-900 font-semibold border border-slate-300">Демо в MAX</a>
+          <a href="index.html#pricing" class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-semibold">Смотреть тарифы</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-16 max-w-5xl mx-auto px-4 sm:px-6">
+      <h2 class="text-2xl sm:text-3xl font-bold text-slate-900">Как работает заселение с мини-сейфом</h2>
+      <div class="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+          <div class="w-9 h-9 rounded-full bg-emerald-600 text-white font-bold flex items-center justify-center mb-4">1</div>
+          <h3 class="font-bold text-slate-900">Договор и фото паспорта</h3>
+          <p class="mt-2 text-sm text-slate-600">Гость заполняет данные, прикладывает фото паспорта, принимает оферту и подписывает PDF-договор ПЭП через кнопку контакта.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+          <div class="w-9 h-9 rounded-full bg-emerald-600 text-white font-bold flex items-center justify-center mb-4">2</div>
+          <h3 class="font-bold text-slate-900">Оплата остатка по СБП</h3>
+          <p class="mt-2 text-sm text-slate-600">Вы указываете сумму остатка (и ссылку на залог при необходимости) прямо в боте — гость переводит и отправляет чек.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+          <div class="w-9 h-9 rounded-full bg-emerald-600 text-white font-bold flex items-center justify-center mb-4">3</div>
+          <h3 class="font-bold text-slate-900">Код кейбокса и видео</h3>
+          <p class="mt-2 text-sm text-slate-600">После нажатия «Одобрить» гость получает актуальный код мини-сейфа, фото/видео прохода к двери и инструкцию по открытию.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+          <div class="w-9 h-9 rounded-full bg-blue-600 text-white font-bold flex items-center justify-center mb-4">4</div>
+          <h3 class="font-bold text-slate-900">Кнопка «Я внутри»</h3>
+          <p class="mt-2 text-sm text-slate-600">Гость забирает ключи и нажимает «Я внутри» — открывается гид (Wi-Fi, парковка, техника, мусор, что рядом). Если забыл — откроется сам через 20–30 мин.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+          <div class="w-9 h-9 rounded-full bg-blue-600 text-white font-bold flex items-center justify-center mb-4">5</div>
+          <h3 class="font-bold text-slate-900">Выезд и сигнал горничной</h3>
+          <p class="mt-2 text-sm text-slate-600">Бот напомнит вернуть ключи в сейф и сбить колёсико. После нажатия «Ключи в сейфе, я выехал(а)» горничная сразу получает уведомление на уборку.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+          <div class="w-9 h-9 rounded-full bg-blue-600 text-white font-bold flex items-center justify-center mb-4">6</div>
+          <h3 class="font-bold text-slate-900">Смена кода и рост в будущем</h3>
+          <p class="mt-2 text-sm text-slate-600">Вы получаете напоминание сменить код командой прямо в боте. Когда позже решите поставить TTLock — просто доподключим модуль.</p>
+        </div>
+      </div>
+
+      <div class="mt-10 rounded-2xl bg-emerald-50 border border-emerald-200 p-6 sm:p-8 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+        <div>
+          <h2 class="text-xl font-bold text-slate-900">Стартовая стоимость без умных замков</h2>
+          <p class="mt-2 text-sm text-slate-700">1 квартира — <strong>10 000 ₽</strong> внедрение (1-й год <strong>15 000 ₽</strong>). 2–4 квартиры — <strong>25 000 ₽</strong>. 5–7 квартир — <strong>35 000 ₽</strong>. Со 2-го года — всего <strong>5 000 ₽/год</strong> (~417 ₽/мес) на любом тарифе.</p>
+        </div>
+        <a href="https://t.me/iGostiufa" target="_blank" rel="noopener noreferrer" class="shrink-0 inline-flex items-center justify-center px-6 py-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-semibold text-sm">Обсудить запуск (@iGostiufa)</a>
+      </div>
+    </section>
+
+    <section class="py-12 bg-white border-t border-slate-200">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 text-center">
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900">Готовы автоматизировать квартиры с кейбоксом?</h2>
+        <div class="mt-6 flex flex-col sm:flex-row sm:flex-wrap justify-center gap-3 text-sm font-semibold">
+          <a href="https://t.me/iGostiufa" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-xl bg-blue-600 hover:bg-blue-700 text-white">Telegram (@iGostiufa)</a>
+          <a href="https://max.ru/u/f9LHodD0cOIawfYF82hCCMcM7IFwvpigwoYOXH3HQNpWbXVIh-emB5zmgMo" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white">Написать в MAX</a>
+          <a href="tel:+79273379436" class="px-5 py-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-900">+7 927 337-94-36</a>
+          <a href="mailto:gidguestchatbot@gmail.com" class="px-5 py-3 rounded-xl border border-slate-200 hover:bg-slate-50 text-slate-800">gidguestchatbot@gmail.com</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-200 bg-slate-50 py-6 text-center text-xs text-slate-500">
+    <div class="max-w-6xl mx-auto px-4 flex flex-wrap justify-center gap-x-5 gap-y-2">
+      <span>© 2026 Гид гостя</span>
+      <a href="index.html" class="hover:text-blue-600">Главная</a>
+      <a href="ttlock.html" class="hover:text-blue-600">Заселение с TTLock</a>
+      <a href="business.html" class="hover:text-blue-600">Для управляющих (10–30+)</a>
+    </div>
+  </footer>
+</body>
+</html>
