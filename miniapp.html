@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini App витрина квартир в MAX и Telegram — прямые брони без комиссий | Гид гостя</title>
+  <meta name="description" content="Мобильная Mini App витрина для посуточной аренды в MAX и Telegram: нативный дизайн, умная форма заявки, маршруты с ценой такси, доставка заявок в текущий бот и 0 ₽ за отдельный сервер.">
+  <meta name="keywords" content="mini app для посуточной аренды, витрина квартир telegram, mini app max квартиры, прямые бронирования без комиссии, гид гостя">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://gidguestbot.github.io/miniapp.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="Гид гостя">
+  <meta property="og:title" content="Mini App витрина квартир в MAX и Telegram — Гид гостя">
+  <meta property="og:description" content="Гость выбирает квартиру и оставляет заявку в 2 тапа прямо внутри мессенджера. Без комиссий агрегаторов, нового бота и платного сервера.">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f8fafc; color: #0f172a; }
+    .hero-bg { background: radial-gradient(circle at 10% 18%, rgba(37,99,235,0.12), transparent 45%), radial-gradient(circle at 90% 12%, rgba(16,185,129,0.10), transparent 42%), linear-gradient(180deg, #ffffff 0%, #f8fafc 100%); }
+  </style>
+</head>
+<body class="antialiased overflow-x-hidden">
+
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-2.5 shrink-0">
+        <span class="w-9 h-9 rounded-xl bg-blue-600 text-white flex items-center justify-center font-bold text-lg">Г</span>
+        <span class="font-bold text-slate-900">Гид гостя</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-5 text-sm font-medium text-slate-600">
+        <a href="index.html" class="hover:text-blue-600 transition-colors">Главная</a>
+        <a href="#features" class="hover:text-blue-600 transition-colors">Возможности</a>
+        <a href="#pricing" class="hover:text-blue-600 transition-colors">Тарифы</a>
+        <a href="#compare" class="hover:text-blue-600 transition-colors">Сравнение</a>
+        <a href="#contact" class="hover:text-blue-600 transition-colors">Контакты</a>
+      </nav>
+      <a href="https://ufakvartira.github.io/igosti-miniapp/" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold transition-colors shrink-0">
+        Живой пример ↗
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero-bg border-b border-slate-200/80">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-14 sm:py-20">
+        <div class="max-w-3xl">
+          <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-blue-50 border border-blue-200 text-blue-700 text-xs font-semibold mb-5">
+            Новый продукт · в связке с «Гидом гостя»
+          </div>
+          <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-slate-900 leading-[1.12]">
+            Mini App витрина квартир в MAX и Telegram
+          </h1>
+          <p class="mt-5 text-base sm:text-lg text-slate-600 leading-relaxed">
+            Нативная мобильная витрина прямо внутри мессенджера — без установки из магазинов приложений. Гость листает квартиры как в приложении, видит маршруты и ориентир по такси, а заявка прилетает вам в уже работающий бот.
+          </p>
+          <div class="mt-7 flex flex-wrap gap-3">
+            <a href="https://ufakvartira.github.io/igosti-miniapp/" target="_blank" rel="noopener noreferrer" class="px-6 py-3.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-semibold text-sm shadow-sm transition-colors">
+              Открыть живой кейс ↗
+            </a>
+            <a href="#pricing" class="px-6 py-3.5 rounded-xl bg-white hover:bg-slate-50 border border-slate-300 text-slate-900 font-semibold text-sm transition-colors">
+              Смотреть тарифы
+            </a>
+            <a href="https://t.me/iGostiufa" target="_blank" rel="noopener noreferrer" class="px-6 py-3.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-semibold text-sm transition-colors">
+              Заказать в Telegram
+            </a>
+          </div>
+          <div class="mt-7 grid grid-cols-1 sm:grid-cols-3 gap-3 text-sm">
+            <div class="bg-white/90 rounded-2xl p-4 border border-slate-200">
+              <div class="font-bold text-slate-900">0 ₽/мес. за сервер</div>
+              <div class="text-xs text-slate-500 mt-0.5">Хостинг витрины бесплатный</div>
+            </div>
+            <div class="bg-white/90 rounded-2xl p-4 border border-slate-200">
+              <div class="font-bold text-slate-900">Без нового бота</div>
+              <div class="text-xs text-slate-500 mt-0.5">Экономия лимита ботов в MAX</div>
+            </div>
+            <div class="bg-white/90 rounded-2xl p-4 border border-slate-200">
+              <div class="font-bold text-slate-900">от 15 000 ₽</div>
+              <div class="text-xs text-slate-500 mt-0.5">Как доп. услуга к «Гиду гостя»</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Two Contours -->
+    <section class="max-w-6xl mx-auto px-4 sm:px-6 py-14 sm:py-16">
+      <div class="max-w-2xl mb-8">
+        <div class="text-xs font-semibold uppercase tracking-wider text-blue-600">Единая система прямых продаж</div>
+        <h2 class="mt-2 text-2xl sm:text-4xl font-extrabold text-slate-900">Чёткое разделение потоков гостей</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <div class="bg-white rounded-3xl p-7 border-2 border-blue-200 shadow-sm">
+          <div class="inline-flex px-3 py-1 rounded-full bg-blue-50 text-blue-700 text-xs font-semibold mb-4">До брони · открытый контур</div>
+          <h3 class="text-xl font-bold text-slate-900">Mini App витрина</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">Открыта для всех новых и повторных гостей из рекламы, соцсетей и рекомендаций. Конвертирует просмотры в прямые заявки без комиссий агрегаторов.</p>
+          <ul class="mt-4 space-y-2 text-sm text-slate-700">
+            <li>• Сторис-хайлайты, фильтры по гостям, адресу и избранному</li>
+            <li>• Карточки с WebP-фото, описаниями, правилами и залогом</li>
+            <li>• Умная форма заявки и переход в модуль бронирования</li>
+            <li>• Скидки 5–10% постоянным гостям и отзывы с Яндекс Карт</li>
+          </ul>
+        </div>
+        <div class="bg-slate-900 text-white rounded-3xl p-7 shadow-sm">
+          <div class="inline-flex px-3 py-1 rounded-full bg-white/10 text-emerald-300 text-xs font-semibold mb-4">После брони · закрытый контур</div>
+          <h3 class="text-xl font-bold">«Гид гостя»</h3>
+          <p class="mt-2 text-sm text-slate-300 leading-relaxed">Доступен только подтверждённым гостям. Автоматизирует заселение, документы, коды доступа и сопровождение без перегрузки владельца.</p>
+          <ul class="mt-4 space-y-2 text-sm text-slate-200">
+            <li>• Договор ПЭП, фото паспорта и фиксация оплаты</li>
+            <li>• Выдача кодов от умного замка или кейбокса</li>
+            <li>• Wi-Fi, техника, парковка, мусор и гид по городу</li>
+            <li>• Уведомления владельцу о новых заявках с витрины</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="max-w-6xl mx-auto px-4 sm:px-6 pb-14 sm:pb-16">
+      <div class="max-w-2xl mb-8">
+        <div class="text-xs font-semibold uppercase tracking-wider text-blue-600">Что уже работает в живом кейсе</div>
+        <h2 class="mt-2 text-2xl sm:text-4xl font-extrabold text-slate-900">Функционал под ключ</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+        <div class="bg-white rounded-2xl p-6 border border-slate-200">
+          <h3 class="font-bold text-slate-900 text-lg">Дизайн как нативное приложение</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">Стеклянная нижняя навигация, сторис-хайлайты, удобные фильтры по числу гостей, адресу и избранному — отлично открывается с телефона.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 border border-slate-200">
+          <h3 class="font-bold text-slate-900 text-lg">Быстрые карточки объектов</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">Оптимизированные WebP-фотографии, подробные описания, условия заезда и выезда, размер залога — всё загружается мгновенно.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 border border-slate-200">
+          <h3 class="font-bold text-slate-900 text-lg">Маршруты и цена такси</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">Показываем гостю дорогу и ориентировочную стоимость поездки от аэропорта и ж/д вокзала до каждой квартиры.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 border border-slate-200">
+          <h3 class="font-bold text-slate-900 text-lg">Умная форма заявки</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">Автоматическое <code>+7</code> и проверка 11 цифр, авто-капитализация имени, умные даты, выбор чипами в 1 тап, автозаполнение из памяти телефона и защита от дублей.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 border border-slate-200">
+          <h3 class="font-bold text-slate-900 text-lg">Доставка заявок в текущий бот</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">Карточка заявки мгновенно приходит владельцу в уже работающий бот «Гид гостя» — отдельный бот создавать не нужно, лимит в MAX экономится.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 border border-slate-200">
+          <h3 class="font-bold text-slate-900 text-lg">Безопасная SEO-настройка</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed"><code>noindex, follow</code> и <code>canonical</code> на основной сайт клиента (витрина не конкурирует с ним в поиске), плюс <code>og:image</code> для красивых превью в мессенджерах, favicon и микроразметка.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Market Comparison -->
+    <section id="compare" class="max-w-6xl mx-auto px-4 sm:px-6 pb-14 sm:pb-16">
+      <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm">
+        <div class="max-w-2xl mb-6">
+          <div class="text-xs font-semibold uppercase tracking-wider text-blue-600">Ориентиры рынка РФ</div>
+          <h2 class="mt-2 text-2xl sm:text-3xl font-extrabold text-slate-900">Почему связка с «Гидом гостя» выгоднее</h2>
+        </div>
+        <div class="overflow-x-auto rounded-2xl border border-slate-200">
+          <table class="w-full text-left border-collapse text-sm">
+            <thead class="bg-slate-50 text-xs uppercase tracking-wide text-slate-500">
+              <tr>
+                <th class="py-3.5 px-4 font-semibold">Формат разработки</th>
+                <th class="py-3.5 px-4 font-semibold">Бюджет под ключ</th>
+                <th class="py-3.5 px-4 font-semibold">Связка с ботом заселения</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200">
+              <tr>
+                <td class="py-3.5 px-4 font-medium text-slate-900">Фриланс под ключ</td>
+                <td class="py-3.5 px-4 text-slate-700">25 000 – 70 000 ₽</td>
+                <td class="py-3.5 px-4 text-slate-500">Оплачивается отдельно</td>
+              </tr>
+              <tr>
+                <td class="py-3.5 px-4 font-medium text-slate-900">Веб-студии</td>
+                <td class="py-3.5 px-4 text-slate-700">100 000 – 250 000 ₽</td>
+                <td class="py-3.5 px-4 text-slate-500">Долгая интеграция</td>
+              </tr>
+              <tr>
+                <td class="py-3.5 px-4 font-medium text-slate-900">Агентства</td>
+                <td class="py-3.5 px-4 text-slate-700">300 000 – 500 000+ ₽</td>
+                <td class="py-3.5 px-4 text-slate-500">Подписка и сопровождение</td>
+              </tr>
+              <tr class="bg-blue-50/70">
+                <td class="py-3.5 px-4 font-bold text-slate-900">Mini App к «Гиду гостя»</td>
+                <td class="py-3.5 px-4 font-extrabold text-blue-700">15 000 – 45 000 ₽</td>
+                <td class="py-3.5 px-4 font-semibold text-emerald-700">Готово «из коробки», 0 ₽ за сервер</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="max-w-6xl mx-auto px-4 sm:px-6 pb-14 sm:pb-16">
+      <div class="max-w-2xl mb-6">
+        <div class="text-xs font-semibold uppercase tracking-wider text-blue-600">Прозрачная стоимость</div>
+        <h2 class="mt-2 text-2xl sm:text-4xl font-extrabold text-slate-900">Тарифы на Mini App витрину</h2>
+        <p class="mt-2 text-sm text-slate-600">Разовая настройка без ежемесячной платы за отдельный сервер витрины.</p>
+      </div>
+      <div class="overflow-x-auto bg-white rounded-3xl border border-slate-200 shadow-sm">
+        <table class="w-full text-left border-collapse text-sm">
+          <thead class="bg-slate-50 text-xs uppercase tracking-wide text-slate-500">
+            <tr>
+              <th class="py-4 px-5 font-semibold">Объём</th>
+              <th class="py-4 px-5 font-semibold">Отдельно (разово)</th>
+              <th class="py-4 px-5 font-semibold bg-blue-50/70 text-blue-800">К «Гиду гостя»</th>
+              <th class="py-4 px-5 font-semibold hidden md:table-cell">Что включено</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200">
+            <tr>
+              <td class="py-4 px-5 font-semibold text-slate-900">1–4 квартиры</td>
+              <td class="py-4 px-5 text-slate-700">19 000 ₽</td>
+              <td class="py-4 px-5 bg-blue-50/40 font-extrabold text-blue-700">15 000 ₽</td>
+              <td class="py-4 px-5 text-slate-600 hidden md:table-cell">Сторис, фильтры, WebP, маршруты, умная форма, SEO</td>
+            </tr>
+            <tr>
+              <td class="py-4 px-5 font-semibold text-slate-900">5–11 квартир</td>
+              <td class="py-4 px-5 text-slate-700">29 000 ₽</td>
+              <td class="py-4 px-5 bg-blue-50/40 font-extrabold text-blue-700">24 000 ₽</td>
+              <td class="py-4 px-5 text-slate-600 hidden md:table-cell">Всё выше + «Привилегии» 5–10% и модуль бронирования</td>
+            </tr>
+            <tr>
+              <td class="py-4 px-5 font-semibold text-slate-900">12–20 квартир</td>
+              <td class="py-4 px-5 text-slate-700">39 000 ₽</td>
+              <td class="py-4 px-5 bg-blue-50/40 font-extrabold text-blue-700">32 000 ₽</td>
+              <td class="py-4 px-5 text-slate-600 hidden md:table-cell">Группировка по районам/комплексам, расширенные фильтры</td>
+            </tr>
+            <tr>
+              <td class="py-4 px-5 font-semibold text-slate-900">21+ квартир</td>
+              <td class="py-4 px-5 text-slate-700">от 50 000 ₽</td>
+              <td class="py-4 px-5 bg-blue-50/40 font-extrabold text-blue-700">45 000 ₽</td>
+              <td class="py-4 px-5 text-slate-600 hidden md:table-cell">Индивидуальная структура каталога и маршрутов</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="mt-4 text-xs sm:text-sm text-slate-500">
+        Добавление новой квартиры в готовую витрину: <strong>1 500–2 000 ₽</strong> разово (или пакет <strong>+4 000 ₽</strong> сразу в витрину и в «Гид гостя»).
+      </p>
+    </section>
+
+    <!-- Contact CTA -->
+    <section id="contact" class="max-w-6xl mx-auto px-4 sm:px-6 pb-16 sm:pb-20">
+      <div class="bg-white rounded-3xl p-7 sm:p-10 border border-slate-200 shadow-sm text-center">
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Хотите такую же витрину для своих квартир?</h2>
+        <p class="mt-2 text-sm sm:text-base text-slate-600 max-w-2xl mx-auto">
+          Посмотрите живой пример, протестируйте форму заявки и напишите нам — рассчитаем запуск под ваш портфель.
+        </p>
+        <div class="mt-6 flex flex-wrap justify-center gap-3 text-sm font-semibold">
+          <a href="https://ufakvartira.github.io/igosti-miniapp/" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white transition-colors">Живой кейс Mini App ↗</a>
+          <a href="https://t.me/iGostiufa" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-xl bg-blue-600 hover:bg-blue-700 text-white transition-colors">Написать в Telegram</a>
+          <a href="https://max.ru/u/f9LHodD0cOIawfYF82hCCMcM7IFwvpigwoYOXH3HQNpWbXVIh-emB5zmgMo" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white transition-colors">Написать в MAX</a>
+          <a href="tel:+79273379436" class="px-5 py-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-900 transition-colors">+7 927 337-94-36</a>
+          <a href="mailto:gidguestchatbot@gmail.com" class="px-5 py-3 rounded-xl border border-slate-200 hover:bg-slate-50 text-slate-800 transition-colors">gidguestchatbot@gmail.com</a>
+        </div>
+        <div class="mt-6 pt-5 border-t border-slate-100 flex flex-wrap justify-center gap-3 text-xs font-semibold">
+          <a href="https://t.me/demo_gid_gostya_bot" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-lg bg-blue-50 text-blue-700 border border-blue-200 hover:bg-blue-100">Демо «Гида гостя» Telegram</a>
+          <a href="https://max.ru/id771001284350_3_bot" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-lg bg-slate-100 text-slate-800 border border-slate-200 hover:bg-slate-200">Демо «Гида гостя» MAX</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-200 bg-slate-50 py-6 text-center text-xs text-slate-500">
+    <div class="max-w-6xl mx-auto px-4 flex flex-wrap justify-center gap-x-5 gap-y-2">
+      <span>© 2026 Гид гостя</span>
+      <a href="index.html" class="hover:text-blue-600">Главная</a>
+      <a href="keybox.html" class="hover:text-blue-600">Заселение с кейбоксом</a>
+      <a href="ttlock.html" class="hover:text-blue-600">Заселение с TTLock</a>
+      <a href="business.html" class="hover:text-blue-600">Для управляющих</a>
+    </div>
+  </footer>
+</body>
+</html>
